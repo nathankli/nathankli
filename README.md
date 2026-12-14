@@ -51,9 +51,9 @@ Mein tägliches Arbeitsprogramm: Aufgaben, Notizen, Projekte und Kalender an ein
 </td>
 <td width="50%" valign="top">
 
-<img src="bilder/schachtrainer.png" alt="Schachtrainer: laufende Partie mit Trainer und Zugliste">
+<a href="https://natelabs.dev/projects/projekte/schachtrainer.html"><img src="bilder/schachtrainer.png" alt="Schachtrainer: laufende Partie mit Trainer und Zugliste"></a>
 
-**Schachtrainer** · Lernprogramm im Browser
+**[Schachtrainer](https://natelabs.dev/projects/projekte/schachtrainer.html)** · Lernprogramm im Browser
 Ein Schach-Lernprogramm für Einsteiger, das komplett offline läuft: Regeln zum Mitmachen, rund 10.000 Taktikaufgaben, Partien gegen eine Schach-Engine in zehn Stärkestufen und eine Nachbesprechung, die erklärt, *warum* ein Zug ein Fehler war. Fehler aus eigenen Partien kommen in Abständen zum Wiederholen zurück.
 
 `TypeScript` `Vite` `Stockfish (WebAssembly)` `Vitest`
