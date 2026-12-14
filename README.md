@@ -1,4 +1,4 @@
-## Hallo, ich bin Nathan 👋
+<a href="https://natelabs.dev/projects/"><img src="bilder/kopf.png" alt="Nathan Klieme. Software, die im Alltag läuft. natelabs.dev/projects"></a>
 
 Ich baue Software, die im Alltag wirklich benutzt wird: eine Wochenplanung, die im Büro eines Handwerksbetriebs am Fernseher hängt, die Webseite einer E-Sport-Turnierserie, mein eigenes Arbeitsprogramm für Windows, einen Schachtrainer, eine Koch-App mit eigenem Server und ein Handyspiel.
 
@@ -16,7 +16,7 @@ Der Quellcode dieser Projekte ist privat. Für ein Bewerbungsgespräch gebe ich 
 <tr>
 <td width="50%" valign="top">
 
-<a href="https://natelabs.dev/projects/projekte/baueinteilung.html"><img src="bilder/baueinteilung-cover.jpg" alt="Baueinteilung: Wochenansicht mit fünf Spalten"></a>
+<a href="https://natelabs.dev/projects/projekte/baueinteilung.html"><img src="bilder/baueinteilung.png" alt="Baueinteilung: Wochenansicht mit fünf Spalten"></a>
 
 **[Baueinteilung](https://natelabs.dev/projects/projekte/baueinteilung.html)** · Auftragsarbeit
 Wochenplanung für einen Handwerksbetrieb: Wer ist diese Woche auf welcher Baustelle? Die Woche passt auf eine Bildschirmseite, alle Geräte sehen Änderungen sofort, und alles läuft auf einem eigenen Rechner im Betrieb.
@@ -40,7 +40,7 @@ Archiv und Turnierseite einer E-Sport-Serie: Turniere, Saisons, Spielbäume, Tea
 <tr>
 <td width="50%" valign="top">
 
-<a href="https://natelabs.dev/projects/projekte/n8ai.html"><img src="bilder/n8ai-start.jpg" alt="N∞.AI: Startansicht"></a>
+<a href="https://natelabs.dev/projects/projekte/n8ai.html"><img src="bilder/n8ai.png" alt="N∞.AI: Startansicht"></a>
 
 **[N∞.AI](https://natelabs.dev/projects/projekte/n8ai.html)** · Desktop-App für Windows
 Mein tägliches Arbeitsprogramm: Aufgaben, Notizen, Projekte und Kalender an einer Stelle. Die Daten bleiben auf dem eigenen Rechner. Dazu kommen Sicherungen und signierte Updates.
@@ -51,7 +51,7 @@ Mein tägliches Arbeitsprogramm: Aufgaben, Notizen, Projekte und Kalender an ein
 </td>
 <td width="50%" valign="top">
 
-<img src="bilder/schachtrainer.png" alt="Schachtrainer: Tagesübersicht mit Lernweg">
+<img src="bilder/schachtrainer.png" alt="Schachtrainer: laufende Partie mit Trainer und Zugliste">
 
 **Schachtrainer** · Lernprogramm im Browser
 Ein Schach-Lernprogramm für Einsteiger, das komplett offline läuft: Regeln zum Mitmachen, rund 10.000 Taktikaufgaben, Partien gegen eine Schach-Engine in zehn Stärkestufen und eine Nachbesprechung, die erklärt, *warum* ein Zug ein Fehler war. Fehler aus eigenen Partien kommen in Abständen zum Wiederholen zurück.
@@ -64,7 +64,7 @@ Ein Schach-Lernprogramm für Einsteiger, das komplett offline läuft: Regeln zum
 <tr>
 <td width="50%" valign="top">
 
-<a href="https://natelabs.dev/projects/projekte/healtheat.html"><img src="bilder/healtheat-cover.jpg" alt="Health Eat: Startseite der App"></a>
+<a href="https://natelabs.dev/projects/projekte/healtheat.html"><img src="bilder/healtheat.png" alt="Health Eat: Startseite der App"></a>
 
 **[Health Eat](https://natelabs.dev/projects/projekte/healtheat.html)** · iPhone-App mit eigenem Backend
 Eine Koch-App, die Wochenplan und Einkauf zusammendenkt: Rezepte passend zum Ernährungsprofil, Kochmodus und geteilte Haushalte. Der Server mit Datenbank dahinter gehört dazu, und ich betreibe ihn selbst.
@@ -75,7 +75,7 @@ Eine Koch-App, die Wochenplan und Einkauf zusammendenkt: Rezepte passend zum Ern
 </td>
 <td width="50%" valign="top">
 
-<a href="https://natelabs.dev/projects/projekte/underworld.html"><img src="bilder/underworld-cover.jpg" alt="Underworld Ledger: Hauptquartier"></a>
+<a href="https://natelabs.dev/projects/projekte/underworld.html"><img src="bilder/underworld.png" alt="Underworld Ledger: Hauptquartier"></a>
 
 **[Underworld Ledger](https://natelabs.dev/projects/projekte/underworld.html)** · Handyspiel
 Ein Aufbauspiel, das komplett auf dem Gerät rechnet: Betriebe, Handel und Marktpreise. Das Spiel läuft auch bei geschlossener App weiter. Es braucht weder Server noch Konto und ist auf Deutsch und Englisch spielbar.
