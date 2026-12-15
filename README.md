@@ -27,9 +27,9 @@ Wochenplanung für einen Handwerksbetrieb: Wer ist diese Woche auf welcher Baust
 </td>
 <td width="50%" valign="top">
 
-<a href="https://pcc.natelabs.dev/"><img src="bilder/pcc.png" alt="Predecessor Championship Circuit: Startseite"></a>
+<a href="https://natelabs.dev/projects/projekte/pcc.html"><img src="bilder/pcc.png" alt="Predecessor Championship Circuit: Startseite"></a>
 
-**[Predecessor Championship Circuit](https://pcc.natelabs.dev/)** · Live-Webseite
+**[Predecessor Championship Circuit](https://natelabs.dev/projects/projekte/pcc.html)** · Live-Webseite · [live ansehen](https://pcc.natelabs.dev/)
 Archiv und Turnierseite einer E-Sport-Serie: Turniere, Saisons, Spielbäume, Teams und Spielerwerte für Europa und Nordamerika. Ergebnisse laufender Turniere werden über einen eigenen Verwaltungsbereich eingetragen und sind sofort online. Die Seite läuft auf einem eigenen Server mit automatisierter Veröffentlichung.
 
 `Astro` `React` `TypeScript` `Node.js` `Docker` `Python`
