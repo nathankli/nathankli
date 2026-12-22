@@ -16,7 +16,7 @@ Vorher habe ich als Houdini- und FX-Artist an Produktionen wie *Extraction 2* un
 <a href="https://natelabs.dev/projects/projekte/baueinteilung.html"><img src="bilder/baueinteilung.png" alt="Baueinteilung auf einem Laptop: Wochentafel mit fünf Spalten"></a>
 <h3><a href="https://natelabs.dev/projects/projekte/baueinteilung.html">Baueinteilung</a></h3>
 <p><b>Wochentafel für einen Handwerksbetrieb.</b> Zeigt am Fernseher im Büro, wer auf welcher Baustelle ist. Änderungen erscheinen sofort auf allen Geräten.</p>
-<p>613 automatische Prüfungen</p>
+<p>707 automatische Prüfungen</p>
 <p><code>TypeScript</code> <code>React</code> <code>Node.js</code> <code>SQLite</code> <code>Docker</code></p>
 </td>
 <td width="50%" valign="top">
@@ -56,7 +56,7 @@ Vorher habe ich als Houdini- und FX-Artist an Produktionen wie *Extraction 2* un
 <h3><a href="https://natelabs.dev/projects/projekte/underworld.html">Underworld Ledger</a></h3>
 <p><b>Aufbauspiel fürs Handy.</b> Betriebe, Handel und Marktpreise, die weiterlaufen, auch wenn die App zu ist.</p>
 <p>Auf Deutsch und Englisch</p>
-<p><code>React Native</code> <code>Expo</code> <code>TypeScript</code> <code>Zustand</code></p>
+<p><code>React Native</code> <code>Expo</code> <code>TypeScript</code> <code>Jest</code></p>
 </td>
 </tr>
 </table>
