@@ -1,3 +1,5 @@
+<p align="right"><b>Deutsch</b> · <a href="https://github.com/nathankli/nathankli/blob/main/README.en.md">English</a></p>
+
 <a href="https://natelabs.dev/"><img src="bilder/kopf.png" alt="Nathan Klieme. Früher Effekte für Filme, heute Software. natelabs.dev"></a>
 
 Ich entwickle Software für den Arbeitsalltag: von der ersten Idee über Bedienung und Gestaltung bis zum laufenden Betrieb auf dem eigenen Server. Sechs Programme sind so entstanden. Die Baueinteilung läuft seit September 2026 täglich in einem Handwerksbetrieb.
