@@ -31,7 +31,7 @@ Before that I worked as a Houdini and FX artist on productions such as *Extracti
 <td width="50%" valign="top">
 <a href="https://natelabs.dev/projects/en/n8ai.html"><img src="bilder/n8ai.png" alt="N∞.AI on a laptop: project overview"></a>
 <h3><a href="https://natelabs.dev/projects/en/n8ai.html">N∞.AI</a></h3>
-<p><b>Organizer for Windows.</b> Tasks, notes, projects and appointments in one place. All data stays on your own computer.</p>
+<p><b>Organizer for Windows.</b> Tasks, notes, projects and appointments in one place. The data is stored on your own computer; Claude helps at the push of a button.</p>
 <p>In daily use</p>
 <p><code>TypeScript</code> <code>React</code> <code>Electron</code> <code>SQLite</code> <code>Playwright</code></p>
 </td>
