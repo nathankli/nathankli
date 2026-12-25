@@ -29,7 +29,7 @@ Before that I worked as a Houdini and FX artist on productions such as *Extracti
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="https://natelabs.dev/projects/en/n8ai.html"><img src="bilder/n8ai.png" alt="N∞.AI on a laptop: project overview"></a>
+<a href="https://natelabs.dev/projects/en/n8ai.html"><img src="bilder/n8ai.png" alt="N∞.AI on a laptop: start screen with a view over a sea of clouds"></a>
 <h3><a href="https://natelabs.dev/projects/en/n8ai.html">N∞.AI</a></h3>
 <p><b>Organizer for Windows.</b> Tasks, notes, projects and appointments in one place. The data is stored on your own computer; Claude helps at the push of a button.</p>
 <p>In daily use</p>
@@ -45,14 +45,14 @@ Before that I worked as a Houdini and FX artist on productions such as *Extracti
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="https://natelabs.dev/projects/en/healtheat.html"><img src="bilder/healtheat.png" alt="Health Eat on two iPhones: recipe and home screen"></a>
+<a href="https://natelabs.dev/projects/en/healtheat.html"><img src="bilder/healtheat.png" alt="Health Eat on two iPhones: home screen with today's lunch and recipe"></a>
 <h3><a href="https://natelabs.dev/projects/en/healtheat.html">Health Eat</a></h3>
 <p><b>Cooking app with a weekly plan.</b> From the recipe to the meal plan to the shopping list.</p>
 <p>Own server with a database</p>
 <p><code>React Native</code> <code>Expo</code> <code>Fastify</code> <code>PostgreSQL</code> <code>Docker</code></p>
 </td>
 <td width="50%" valign="top">
-<a href="https://natelabs.dev/projects/en/underworld.html"><img src="bilder/underworld.png" alt="Underworld Ledger on two iPhones: headquarters and businesses"></a>
+<a href="https://natelabs.dev/projects/en/underworld.html"><img src="bilder/underworld.png" alt="Underworld Ledger on two iPhones: overview with cash balance and police alert"></a>
 <h3><a href="https://natelabs.dev/projects/en/underworld.html">Underworld Ledger</a></h3>
 <p><b>Tycoon game for mobile.</b> Businesses, trading and market prices that keep moving even while the app is closed.</p>
 <p>In German and English</p>

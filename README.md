@@ -29,7 +29,7 @@ Vorher habe ich als Houdini- und FX-Artist an Produktionen wie *Extraction 2* un
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="https://natelabs.dev/projects/projekte/n8ai.html"><img src="bilder/n8ai.png" alt="N∞.AI auf einem Laptop: Projektübersicht"></a>
+<a href="https://natelabs.dev/projects/projekte/n8ai.html"><img src="bilder/n8ai.png" alt="N∞.AI auf einem Laptop: Startbildschirm mit Blick über ein Wolkenmeer"></a>
 <h3><a href="https://natelabs.dev/projects/projekte/n8ai.html">N∞.AI</a></h3>
 <p><b>Organizer für Windows.</b> Aufgaben, Notizen, Projekte und Termine an einer Stelle. Die Daten liegen auf dem eigenen Rechner, Claude hilft auf Knopfdruck.</p>
 <p>Täglich im Einsatz</p>
@@ -45,14 +45,14 @@ Vorher habe ich als Houdini- und FX-Artist an Produktionen wie *Extraction 2* un
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="https://natelabs.dev/projects/projekte/healtheat.html"><img src="bilder/healtheat.png" alt="Health Eat auf zwei iPhones: Rezept und Startseite"></a>
+<a href="https://natelabs.dev/projects/projekte/healtheat.html"><img src="bilder/healtheat.png" alt="Health Eat auf zwei iPhones: Startseite mit dem heutigen Mittagessen und Rezept"></a>
 <h3><a href="https://natelabs.dev/projects/projekte/healtheat.html">Health Eat</a></h3>
 <p><b>Koch-App mit Wochenplan.</b> Vom Rezept über die Wochenplanung bis zur Einkaufsliste.</p>
 <p>Eigener Server mit Datenbank</p>
 <p><code>React Native</code> <code>Expo</code> <code>Fastify</code> <code>PostgreSQL</code> <code>Docker</code></p>
 </td>
 <td width="50%" valign="top">
-<a href="https://natelabs.dev/projects/projekte/underworld.html"><img src="bilder/underworld.png" alt="Underworld Ledger auf zwei iPhones: Hauptquartier und Betriebe"></a>
+<a href="https://natelabs.dev/projects/projekte/underworld.html"><img src="bilder/underworld.png" alt="Underworld Ledger auf zwei iPhones: Übersicht mit Geldstand und Polizeialarm"></a>
 <h3><a href="https://natelabs.dev/projects/projekte/underworld.html">Underworld Ledger</a></h3>
 <p><b>Aufbauspiel fürs Handy.</b> Betriebe, Handel und Marktpreise, die weiterlaufen, auch wenn die App zu ist.</p>
 <p>Auf Deutsch und Englisch</p>
